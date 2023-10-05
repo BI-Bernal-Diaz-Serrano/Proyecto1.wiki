@@ -2,6 +2,7 @@
 
 Informacion tomada de: https://www.unfpa.org/sdg
 
+### ODS
 ODS: Los Objetivos de Desarrollo Sostenible (ODS) son un conjunto de 17 objetivos globales establecidos por la Asamblea General de las Naciones Unidas en 2015 como parte de la Agenda 2030 para el Desarrollo Sostenible. Estos objetivos están diseñados para abordar los múltiples aspectos del desarrollo global, incluyendo la pobreza, el hambre, la salud, la educación, la justicia social, la igualdad de género y la sostenibilidad ambiental, con la meta de crear un futuro mejor y más sostenible para todos.
 
 ODS 3: Garantizar una vida sana y promover el bienestar para todos en todas las edades
@@ -38,6 +39,31 @@ Rol del UNFPA: Apoya políticas y programas que promueven la igualdad de género
    - **Reducción de la Violencia de Género:** Al enfocarse en eliminar todas las formas de violencia contra mujeres y niñas, se puede esperar una sociedad más segura y justa donde todos los ciudadanos puedan prosperar.
    - **Participación Equitativa:** Fomentar la participación activa de las mujeres en todos los niveles de la toma de decisiones en Colombia asegurará que se representen sus intereses y se avance hacia una verdadera igualdad de género.
    - **Desarrollo Económico:** Al empoderar a las mujeres y niñas y asegurar sus derechos reproductivos y de salud sexual, se contribuye al desarrollo económico al permitir que participen plenamente en la fuerza laboral.
+
+### Definición de los objetivos
+**1. Mejorar la Eficiencia del Análisis de Datos Textuales:**
+   - Automatizar el proceso de clasificación de textos relacionados con problemáticas locales, eliminando la necesidad de una revisión manual extensiva y permitiendo una respuesta y análisis más rápidos.
+
+**2. Facilitar la Interacción con los Resultados del Modelo:**
+   - Crear una interfaz de usuario o aplicación amigable que permita a los stakeholders acceder y utilizar los resultados del modelo de manera efectiva, facilitando la toma de decisiones y la formulación de estrategias.
+
+**3. Contribuir al Cumplimiento de los ODS en el Contexto Local:**
+   - A través de la información y análisis proporcionados por el modelo, orientar la creación e implementación de políticas y estrategias que aborden de manera efectiva las problemáticas locales, contribuyendo al cumplimiento de los ODS.
+
+
+### Criterios de éxito
+
+**1. Precisión del Modelo:**
+   - Alcanzar o superar un umbral establecido de precisión en la clasificación de textos, asegurando que la información analizada y categorizada es fiable y puede ser utilizada para fundamentar decisiones.
+
+**2. Usabilidad de la Aplicación:**
+   - Desarrollar una plataforma que sea intuitiva y accesible para los usuarios, permitiendo que interactúen y extraigan valor de los datos procesados sin barreras tecnológicas significativas.
+
+**3. Impacto en la Toma de Decisiones:**
+   - Que los insights y análisis proporcionados por el modelo sean incorporados en el proceso de toma de decisiones y formulación de políticas, evidenciando un impacto directo en las estrategias implementadas.
+
+**4. Alineación con los ODS:**
+   - Lograr que las políticas y estrategias derivadas del análisis de los datos estén alineadas con los ODS y contribuyan de manera tangible a la mejora de las problemáticas identificadas en el contexto local.
 
 
 | Elementos | Respuesta|
