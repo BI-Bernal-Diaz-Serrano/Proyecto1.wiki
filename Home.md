@@ -1,4 +1,4 @@
- **Entendimiento del negocio y enfoque analítico**
+ #Entendimiento del negocio y enfoque analítico
 
 | Título Columna 1 | Título Columna 2 |
 |------------------|------------------|
