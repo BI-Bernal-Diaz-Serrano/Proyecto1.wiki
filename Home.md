@@ -1,6 +1,6 @@
  # Entendimiento del negocio y enfoque analítico
 
-Basandonos en la informacion tomada de: https://www.unfpa.org/sdg
+Informacion tomada de: https://www.unfpa.org/sdg
 
 ODS: Los Objetivos de Desarrollo Sostenible (ODS) son un conjunto de 17 objetivos globales establecidos por la Asamblea General de las Naciones Unidas en 2015 como parte de la Agenda 2030 para el Desarrollo Sostenible. Estos objetivos están diseñados para abordar los múltiples aspectos del desarrollo global, incluyendo la pobreza, el hambre, la salud, la educación, la justicia social, la igualdad de género y la sostenibilidad ambiental, con la meta de crear un futuro mejor y más sostenible para todos.
 
