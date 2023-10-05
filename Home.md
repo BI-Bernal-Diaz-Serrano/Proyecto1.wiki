@@ -40,7 +40,7 @@ Rol del UNFPA: Apoya políticas y programas que promueven la igualdad de género
    - **Participación Equitativa:** Fomentar la participación activa de las mujeres en todos los niveles de la toma de decisiones en Colombia asegurará que se representen sus intereses y se avance hacia una verdadera igualdad de género.
    - **Desarrollo Económico:** Al empoderar a las mujeres y niñas y asegurar sus derechos reproductivos y de salud sexual, se contribuye al desarrollo económico al permitir que participen plenamente en la fuerza laboral.
 
-### Definición de los objetivos
+### Objetivos del negocio
 **1. Mejorar la Eficiencia del Análisis de Datos Textuales:**
    - Automatizar el proceso de clasificación de textos relacionados con problemáticas locales, eliminando la necesidad de una revisión manual extensiva y permitiendo una respuesta y análisis más rápidos.
 
