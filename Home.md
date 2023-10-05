@@ -1,7 +1,21 @@
  # Entendimiento del negocio y enfoque analítico
 
-| Título Columna 1 | Título Columna 2 |
+| Elementos | Respuesta|
 |------------------|------------------|
-| Contenido fila 1 | Contenido fila 1 |
-| Contenido fila 2 | Contenido fila 2 |
-| Contenido fila 3 | Contenido fila 3 |
+| Oportunidad/problema Negocio | Contenido fila 1 |
+| Enfoque analítico 
+(Descripción del 
+requerimiento desde el 
+punto de vista de 
+aprendizaje automático)
+e incluya las técnicas y 
+algoritmos que propone 
+utilizar. | Contenido fila 2 |
+| Organización y rol dentro 
+de ella que se beneficia 
+con la oportunidad 
+definida
+ | Contenido fila 3 |
+| Contacto con experto 
+externo al proyecto
+ | Contenido fila 4 |
