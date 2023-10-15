@@ -6,4 +6,6 @@ Codigo Pipeline mejor Modelo y sus Estadisticas (F1):
 
 Documento de Reporte:
 
+Video de presentacion: 
+
 Excel Datos con etiquetas Asignadas por mejor Modelo:
