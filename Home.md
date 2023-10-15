@@ -61,9 +61,9 @@ c.    Modelo Felipe (Máquinas de Soporte Vectorial (SVM))
 
 Sección 4: Finalizar Entregables y mejor modelo 
 
-8.      Seleccionar mejor algoritmo y hacerle el pipeline (Bernal y Serrano) 
+8. Seleccionar mejor algoritmo y hacerle el pipeline (Bernal y Serrano) 
 
-9.      Hacer el video (Santiago) 
+9.  Hacer el video (Santiago) 
 
 10.    Hacer el Mapa de actores relacionado con un producto de datos creado con el modelo analítico construido 
 
