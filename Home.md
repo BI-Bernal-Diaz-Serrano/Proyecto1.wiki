@@ -18,6 +18,59 @@ Video de presentacion:
 
 Excel Datos con etiquetas Asignadas por mejor Modelo:
 
+## Planeacion de Tareas por secciones:
+Actividades planeadas por sección: 
+
+Sección 1: Entender el proyecto 
+
+1.    Llenar Entendimiento del negocio y enfoque analítico 
+
+2.    Definir cuáles son los 3 algoritmos de Clasificación que vamos a usar y las necesidades de los datos 
+
+3.    Perfilamiento y análisis de la calidad de los datos 
+
+------------------------------------------------------------------------------------------------------------- 
+
+Sección 2: Investigación y Preparación de datos 
+
+4.    Mirar cómo hacer la transformación de texto a variables 
+
+5.    Hacer la preparación de los datos 
+
+------------------------------------------------------------------------------------------------------------- 
+
+Sección 3: Implementar y probar Modelos 
+
+6.    Aplicar modelos y probar para mejores hiperparametros 
+
+a.    Modelo Santiago (K-Nearest Neighbors) 
+
+b.    Modelo Juan Bernal (Regresión logística) 
+
+c.    Modelo Felipe (Máquinas de Soporte Vectorial (SVM)) 
+
+7.    Reportar métricas de calidad de los modelos 
+
+a.    Modelo Santiago (K-Nearest Neighbors) 
+
+b.    Modelo Juan Bernal (Regresión Logística) 
+
+c.    Modelo Felipe (Máquinas de Soporte Vectorial (SVM)) 
+
+------------------------------------------------------------------------------------------------------------- 
+
+Sección 4: Finalizar Entregables y mejor modelo 
+
+8.      Seleccionar mejor algoritmo y hacerle el pipeline (Bernal y Serrano) 
+
+9.      Hacer el video (Santiago) 
+
+10.    Hacer el Mapa de actores relacionado con un producto de datos creado con el modelo analítico construido 
+
+11.    Arreglar Wiki para la entrega 
+
+Nota: Las actividades que no tienen nombre indicando el responsable se hicieron en conjunto de manera asincrónica. 
+
 ## Reporte Reuniones: 
 
 Octubre Miércoles 4 2023: Reunión de Lanzamiento y Planeación: 
