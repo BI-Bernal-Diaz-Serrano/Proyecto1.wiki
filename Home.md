@@ -10,13 +10,15 @@ Santiago Diaz: Colíder de Analítica
 ## Entregables
 Codigo Exploracion de Modelos Desarrollado: https://github.com/BI-Bernal-Diaz-Serrano/Proyecto1/blob/main/CodigoFinal.ipynb
 
-Codigo Pipeline mejor Modelo y sus Estadisticas (F1):
+Codigo Pipeline mejor Modelo(Máquinas de Soporte Vectorial (SVM)) y sus Estadisticas (F1):https://github.com/BI-Bernal-Diaz-Serrano/Proyecto1/blob/main/pipeline.ipynb
+
+Pipeline: https://github.com/BI-Bernal-Diaz-Serrano/Proyecto1/blob/main/text_classification_pipeline.joblib
 
 Documento de Reporte:
 
 Video de presentacion: 
 
-Excel Datos con etiquetas Asignadas por mejor Modelo:
+Excel Datos con etiquetas Asignadas por mejor Modelo:https://github.com/BI-Bernal-Diaz-Serrano/Proyecto1/blob/main/SinEtiquetatest_cat_345.xlsx
 
 ## Planeacion de Tareas por secciones:
 Actividades planeadas por sección: 
