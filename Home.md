@@ -14,9 +14,9 @@ Codigo Pipeline mejor Modelo(Máquinas de Soporte Vectorial (SVM)) y sus Estadis
 
 Pipeline: https://github.com/BI-Bernal-Diaz-Serrano/Proyecto1/blob/main/text_classification_pipeline.joblib
 
-Documento de Reporte:
+Documento de Reporte:https://github.com/BI-Bernal-Diaz-Serrano/Proyecto1/blob/main/Reporte.pdf
 
-Video de presentacion: 
+Video de presentacion: en el padlet
 
 Excel Datos con etiquetas Asignadas por mejor Modelo:https://github.com/BI-Bernal-Diaz-Serrano/Proyecto1/blob/main/SinEtiquetatest_cat_345.xlsx
 
