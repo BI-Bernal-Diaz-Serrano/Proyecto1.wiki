@@ -6,6 +6,8 @@ Juan Andrés Bernal: Líder de Datos, Líder de Negocio
 Juan Felipe Serrano: Colíder Analítica, Líder Proyecto 
 
 Santiago Diaz: Colíder de Analítica 
+Reflexion:
+El trabajo fluyo muy bien y todo salio acorde al plan, talvez un poco sobre el tiempo pero de resto la distribucion fue asertada
 
 ## Entregables
 Codigo Exploracion de Modelos Desarrollado: https://github.com/BI-Bernal-Diaz-Serrano/Proyecto1/blob/main/CodigoFinal.ipynb
