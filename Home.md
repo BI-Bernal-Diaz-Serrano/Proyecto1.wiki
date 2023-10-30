@@ -12,6 +12,10 @@ Antonio Xue Aguijo: Experto en Estadistica
 
 ## Links de Entrega Etapa 2  
 
+Presentacion: https://youtu.be/8yA8vOsAcFo?si=ch8LBCbPgHOSPwf5
+
+Reporte: Esta en Bloqueneon
+
 ## Trabajo en equipo Etapa 1
 
 Juan Andrés Bernal: Líder de Datos, Líder de Negocio 
