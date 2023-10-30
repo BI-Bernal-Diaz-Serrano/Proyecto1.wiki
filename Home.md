@@ -8,7 +8,9 @@ Juan Felipe Serrano: Ingeniero de software responsable del diseño de la aplicac
 
 Santiago Diaz: Ingeniero de software responsable de desarrollar la aplicación final 
 
-Antonio Xue Aguijo: Experto en Estadistica:  
+Antonio Xue Aguijo: Experto en Estadistica
+
+## Links de Entrega Etapa 2  
 
 ## Trabajo en equipo Etapa 1
 
