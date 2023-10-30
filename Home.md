@@ -1,5 +1,16 @@
  # Wiki
-## Trabajo en equipo
+## Trabajo en equipo Etapa 2
+Definición de Roles: 
+
+Juan Andrés Bernal: Líder de proyecto, Ingeniero de datos 
+
+Juan Felipe Serrano: Ingeniero de software responsable del diseño de la aplicación y resultados 
+
+Santiago Diaz: Ingeniero de software responsable de desarrollar la aplicación final 
+
+Antonio Xue Aguijo: Experto en Estadistica:  
+
+## Trabajo en equipo Etapa 1
 
 Juan Andrés Bernal: Líder de Datos, Líder de Negocio 
 
